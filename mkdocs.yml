@@ -1,0 +1,81 @@
+site_name: Python segur
+site_description: "Python per a qui administra sistemes: llegir registres, parlar amb API i fer eines que no es puguin fer servir en contra teva"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Python-Segur/
+repo_url: https://github.com/diegogonzalez48/Python-Segur
+repo_name: Python-Segur
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - "Inici": index.md
+  - "1 · Començar":
+      - "L0 · Preparar l'equip": l0-equip.md
+      - "L1 · El mínim per llegir codi": l1-minim.md
+      - "L2 · Fitxers i registres": l2-registres.md
+      - "L3 · Un guió que es pot deixar sol": l3-guio.md
+  - "2 · Parlar amb altres":
+      - "L4 · Executar ordres": l4-ordres.md
+      - "L5 · API i secrets": l5-api.md
+      - "L6 · Dades de fora": l6-dades.md
+  - "3 · Mantenir-ho":
+      - "L7 · Paquets d'altres": l7-paquets.md
+      - "L8 · Proves": l8-proves.md
+  - "4 · Laboratoris":
+      - "Lab 1 · Qui ha entrat?": labs/lab1.md
+      - "Lab 2 · El guió heretat": labs/lab2.md
+      - "Lab 3 · L'API antipàtica": labs/lab3.md
+  - "Annexos":
+      - "A · Full de referència": annexos/xuleta.md
+      - "B · Ús als mòduls": annexos/moduls.md
+  - "Bibliografia oficial": bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
