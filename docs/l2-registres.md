@@ -5,6 +5,8 @@
 
 ## Obrir
 
+[![Amb read tot va a la memòria; línia a línia només n'hi ha una cada vegada](assets/images/linia-a-linia.svg){ width="800" loading=lazy }](assets/images/linia-a-linia.svg)
+
 ```python
 with open('auth.log', encoding='utf-8', errors='replace') as f:
     for linia in f:
