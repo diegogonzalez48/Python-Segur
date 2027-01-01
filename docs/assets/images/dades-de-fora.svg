@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Entre el que ve de fora i el teu programa, una porta</title>
+<desc id="d">Fitxers, API, formularis i noms d&#x27;equip són dades de fora. Passen per una comprovació de format, tipus i valors permesos. Després, cap a una consulta amb paràmetres o una ordre amb llista, mai enganxades a una cadena.</desc>
+<defs><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Entre el que ve de fora i el teu programa, una porta</text>
+<rect x="28" y="74" width="160" height="36" rx="7" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="108" y="97" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">Fitxers</text>
+<polyline points="190,92 258,128.0" fill="none" stroke="#b3261e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<rect x="28" y="122" width="160" height="36" rx="7" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="108" y="145" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">Respostes d&#x27;API</text>
+<polyline points="190,140 258,152.0" fill="none" stroke="#b3261e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<rect x="28" y="170" width="160" height="36" rx="7" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="108" y="193" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">Formularis</text>
+<polyline points="190,188 258,176.0" fill="none" stroke="#b3261e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<rect x="28" y="218" width="160" height="36" rx="7" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="108" y="241" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">Noms d&#x27;equip</text>
+<polyline points="190,236 258,200.0" fill="none" stroke="#b3261e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<rect x="262" y="74" width="232" height="180" rx="10" fill="#e0f2f0" stroke="#00695c" stroke-width="2.2"/>
+<text x="378" y="98" font-size="16" fill="#00695c" text-anchor="middle" font-weight="700">Comprova en entrar</text>
+<circle cx="286" cy="124" r="13" fill="#00695c"/><path d="M280 124l4 5l8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="306" y="129" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">format: json.loads, safe_load</text>
+<circle cx="286" cy="156" r="13" fill="#00695c"/><path d="M280 156l4 5l8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="306" y="161" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">tipus: és un nombre?</text>
+<circle cx="286" cy="188" r="13" fill="#00695c"/><path d="M280 188l4 5l8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="306" y="193" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">valors: és a la llista?</text>
+<circle cx="286" cy="220" r="13" fill="#00695c"/><path d="M280 220l4 5l8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="306" y="225" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">mida: no és massa gran?</text>
+<polyline points="498,104 556,104" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="560" y="79" width="212" height="50" rx="8" fill="#ffffff" stroke="#00695c" stroke-width="1.7"/>
+<text x="666" y="100" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">Base de dades</text>
+<text x="666" y="119" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">WHERE nom = ?</text>
+<polyline points="498,164 556,164" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="560" y="139" width="212" height="50" rx="8" fill="#ffffff" stroke="#00695c" stroke-width="1.7"/>
+<text x="666" y="160" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">Ordre del sistema</text>
+<text x="666" y="179" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">[&#x27;ping&#x27;, &#x27;-c1&#x27;, nom]</text>
+<polyline points="498,224 556,224" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<rect x="560" y="199" width="212" height="50" rx="8" fill="#ffffff" stroke="#00695c" stroke-width="1.7"/>
+<text x="666" y="220" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">Pantalla o informe</text>
+<text x="666" y="239" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">text, mai codi</text>
+<rect x="28" y="272" width="744" height="44" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.7"/>
+<circle cx="54" cy="294" r="13" fill="#b3261e"/><path d="M49 289l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="78" y="299" font-size="14" fill="#b3261e" text-anchor="start" font-weight="600">eval, exec, pickle.loads i yaml.load poden executar el que hi ha a dins: mai amb dades de fora</text>
+<rect x="28" y="332" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="356" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">El que es passa a part no es pot convertir en ordre: ni a SQL ni al sistema.</text>
+<text x="44" y="378" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Si no compleix, es rebutja i s&#x27;apunta. No s&#x27;intenta «arreglar» el que ha enviat un desconegut.</text>
+</svg>

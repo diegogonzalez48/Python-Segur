@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Cinc gigues passen per un portàtil de vuit</title>
+<desc id="d">Amb read, tot el fitxer es carrega a la memòria. Recorrent el fitxer línia a línia, només n&#x27;hi ha una a la memòria cada vegada, i es desa només el resum.</desc>
+<defs><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="408" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Cinc gigues passen per un portàtil de vuit</text>
+<rect x="28" y="62" width="744" height="116" rx="12" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.6"/>
+<text x="42" y="85" font-size="15" fill="#b3261e" text-anchor="start" font-weight="700">f.read()</text>
+<path d="M66 105h19l9 9v29h-28z" fill="#ffffff" stroke="#b3261e" stroke-width="2"/><path d="M72 120h16m-16 7h16m-16 7h10" stroke="#b3261e" stroke-width="2"/>
+<text x="80" y="164" font-size="14" fill="#17313a" text-anchor="middle" font-weight="700">5 GB</text>
+<polyline points="110,124 250,124" fill="none" stroke="#b3261e" stroke-width="9" stroke-linejoin="round"/>
+<polyline points="250,124 296,124" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<rect x="300" y="88" width="250" height="76" rx="8" fill="#b3261e" stroke="#b3261e" stroke-width="1.5"/>
+<text x="425" y="122" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Memòria plena</text>
+<text x="425" y="144" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="400">5 GB i més</text>
+<circle cx="590" cy="126" r="13" fill="#b3261e"/><path d="M585 121l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="612" y="131" font-size="14" fill="#b3261e" text-anchor="start" font-weight="600">l&#x27;equip s&#x27;arrossega</text>
+<rect x="28" y="194" width="744" height="116" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="42" y="217" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">for linia in f:</text>
+<path d="M66 237h19l9 9v29h-28z" fill="#ffffff" stroke="#00695c" stroke-width="2"/><path d="M72 252h16m-16 7h16m-16 7h10" stroke="#00695c" stroke-width="2"/>
+<text x="80" y="296" font-size="14" fill="#17313a" text-anchor="middle" font-weight="700">5 GB</text>
+<rect x="122" y="250" width="22" height="10" rx="3" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<rect x="151" y="250" width="22" height="10" rx="3" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<rect x="180" y="250" width="22" height="10" rx="3" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<rect x="209" y="250" width="22" height="10" rx="3" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<rect x="238" y="250" width="22" height="10" rx="3" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<rect x="267" y="250" width="22" height="10" rx="3" fill="#00695c" stroke="#00695c" stroke-width="1.5"/>
+<rect x="300" y="220" width="250" height="76" rx="8" fill="#ffffff" stroke="#00695c" stroke-width="2"/>
+<rect x="312" y="232" width="92" height="52" rx="6" fill="#e0f2f0" stroke="#00695c" stroke-width="1.5"/>
+<text x="358" y="262" font-size="14" fill="#00695c" text-anchor="middle" font-weight="700">una línia</text>
+<text x="476" y="253" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">comptador</text>
+<text x="476" y="272" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">per adreça</text>
+<circle cx="590" cy="258" r="13" fill="#00695c"/><path d="M584 258l4 5l8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="612" y="263" font-size="14" fill="#00695c" text-anchor="start" font-weight="600">gairebé no creix</text>
+<rect x="28" y="326" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="350" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">with tanca el fitxer encara que hi hagi un error, i errors=&#x27;replace&#x27; evita que un byte estrany aturi l&#x27;anàlisi.</text>
+<text x="44" y="372" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Si el que desa creix amb cada línia (una llista amb totes), torna a ser el cas de dalt.</text>
+</svg>

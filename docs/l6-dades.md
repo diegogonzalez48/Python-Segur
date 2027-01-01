@@ -5,6 +5,8 @@
 
 ## Formats que executen codi
 
+[![Les dades de fora es comproven en entrar i es passen a part, mai com a codi](assets/images/dades-de-fora.svg){ width="800" loading=lazy }](assets/images/dades-de-fora.svg)
+
 ```python
 >>> eval('2 + 2')                   # sembla còmode…
 4
